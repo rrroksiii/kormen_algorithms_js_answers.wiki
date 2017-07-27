@@ -2,3 +2,17 @@
 ### 2.1 Insertion sort
 #### 2.1.1
 ![screenshot of sample](http://ipic.su/img/img7/fs/Screenshot_3.1501140552.png)
+
+#### 2.1.2
+    var a = [31, 41, 59, 26, 41, 58];
+
+    for (var i = 2; i <= a.length; i++) {
+	    var key = a[i],
+		    j = i - 1;
+	    while (j >= 0 && a[j] > key) {
+		    a[j+1] = a[j];
+		    j = j - 1;
+		    a[j+1] = key;
+	    }
+    }
+    console.log(a);

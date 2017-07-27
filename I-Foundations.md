@@ -33,3 +33,21 @@
     console.log(a);
 
     //[59, 58, 41, 41, 31, 26]
+
+#### 2.1.3
+The searching problem:
+
+     function doSearch(arr, v) {
+         for (var i = 0; i < arr.length; i++) {
+             if (arr[i] === v) {
+        	     console.log(i);
+                 return true;
+             }
+         }
+         console.log("NIL");
+         return false;
+     }
+
+     doSearch([1, 5, 4, 8], 4);
+
+     //2

@@ -72,3 +72,10 @@ The searching problem:
     //[undefined × 2, 0, 0.5, 1.25, NaN]
     // underfined = 0, NaN = 1
     //>>>>[0, 0, 0, 1, 1]
+
+***
+### 2.2 Analyzing algorithms
+#### 2.2.1
+Θ(n^3)
+
+#### 2.2.2

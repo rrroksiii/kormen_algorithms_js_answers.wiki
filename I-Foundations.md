@@ -79,3 +79,20 @@ The searching problem:
 Θ(n^3)
 
 #### 2.2.2
+DON'T WORK
+    function start(arrA) {
+	    var n = arrA.length;
+	    for (var i = 1; i <= n-1; i++) {
+	        var min = i;
+		for (var j = i; j <= n; i++) {
+		    if(arrA[j] < arrA[min]){
+		        min = j;
+		    }
+		    var tmp = arrA[i];
+		    arrA[i] = arrA[min];
+		    arrA[min] = tmp;
+		    }
+	    }
+	    console.log(arrA);
+    }
+    start([5,6,8,4,3,2]); 

@@ -54,6 +54,7 @@ The searching problem:
 
 #### 2.1.4
 ![screenshot of sample](http://ipic.su/img/img7/fs/Screenshot_1.1501503131.png)
+
     function start(arrA, arrB) {
          var arrC = [];
          var n = arrA.length = arrB.length;

@@ -80,6 +80,7 @@ The searching problem:
 
 #### 2.2.2
 DON'T WORK
+
     function start(arrA) {
 	    var n = arrA.length;
 	    for (var i = 1; i <= n-1; i++) {

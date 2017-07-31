@@ -54,20 +54,20 @@ The searching problem:
 
 #### 2.1.4
 ![screenshot of sample](http://ipic.su/img/img7/fs/Screenshot_1.1501503131.png)
-     function start(arrA, arrB) {
-	     var arrC = [];
-	     var n = arrA.length = arrB.length;
-	     arrC.length = n+1;
-     	     var carry = 0;
-	     for (var i = 1; i <= n; i++) {
-		     arrC[i+1] = (arrA[i] + arrB[i] + carry) % 2;
-		     carry = (arrA[i] + arrB[i] + carry) / 2; 
-		     arrC[i+1] = carry;
-		     console.log(arrC);
-		     }
-     }
-     start([1,0,0,1], [0,0,1,1]);
+    function start(arrA, arrB) {
+         var arrC = [];
+         var n = arrA.length = arrB.length;
+         arrC.length = n+1;
+         var carry = 0;
+    for (var i = 1; i <= n; i++) {
+        arrC[i+1] = (arrA[i] + arrB[i] + carry) % 2;
+        carry = (arrA[i] + arrB[i] + carry) / 2; 
+        arrC[i+1] = carry;
+        console.log(arrC);
+        }
+    }
+    start([1,0,0,1], [0,0,1,1]);
 
-     //[undefined × 2, 0, 0.5, 1.25, NaN]
-     // underfined = 0, NaN = 1
-     //>>>>[0, 0, 0, 1, 1]
+    //[undefined × 2, 0, 0.5, 1.25, NaN]
+    // underfined = 0, NaN = 1
+    //>>>>[0, 0, 0, 1, 1]

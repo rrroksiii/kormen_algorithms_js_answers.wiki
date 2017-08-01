@@ -98,3 +98,11 @@ Selection sort
      }
 
      SelectionSort([5,6,8,4,3,2]);
+
+#### 2.2.3
+
+* The average situation should be to find (n + 1) / 2 elements 
+* worst case is n
+* Assuming equal probability of occurrence 1/n, average number of elements which need to be checked is 1/n * (1 + 2 + ... +n) = (n+1)/2. Running time is Θ(n)
+* Worst case, the element to search is dead last in the array. In that case n elements need to be searched. Running time is Θ(n)
+//So are Θ (n)

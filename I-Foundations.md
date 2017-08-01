@@ -106,3 +106,7 @@ Selection sort
 * Assuming equal probability of occurrence 1/n, average number of elements which need to be checked is 1/n * (1 + 2 + ... +n) = (n+1)/2. Running time is Θ(n)
 * Worst case, the element to search is dead last in the array. In that case n elements need to be searched. Running time is Θ(n)
 //So are Θ (n)
+
+#### 2.2.4
+
+Modify the algorithm so it checks whether the input satisfies some special case condition. If it does, output a pre-computed answer.

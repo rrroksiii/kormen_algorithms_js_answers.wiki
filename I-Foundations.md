@@ -110,3 +110,9 @@ Selection sort
 #### 2.2.4
 
 Modify the algorithm so it checks whether the input satisfies some special case condition. If it does, output a pre-computed answer.
+
+***
+### 2.3  Designing algorithms
+#### 2.3.1
+![screenshot of sample](http://ipic.su/img/img7/fs/merge.1501587784.png)
+
